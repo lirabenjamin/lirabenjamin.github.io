@@ -1,0 +1,15 @@
+---
+title: "Bio"
+output: html_document
+editor_options:
+  markdown:
+    wrap: 72
+---
+
+This page is a personal reference for copy-pasting boilerplate text
+(bios, blurbs) into forms, talk introductions, and press requests. It is
+not linked from the site navigation.
+
+### Short bio
+
+> Benjamin Lira is a Postdoctoral Scholar in Marketing at The Wharton School, University of Pennsylvania, and a Penn AI Fellow. His research examines how human–AI systems can enhance individual and societal outcomes. By building AI tools and interfaces and combining them with psychological theory, he seeks to understand when AI enhances—and when it erodes—learning, decision-making, and social behavior. When possible, he partners with organizations to evaluate these interventions in real-world settings.

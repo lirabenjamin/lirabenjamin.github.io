@@ -22,7 +22,7 @@ output: html_document
 
 **I study when AI builds human capability—and when it undermines it.**
 
-I am a Postdoctoral Scholar at the [University of Pennsylvania](upenn.edu)'s Wharton School and a Penn AI fellow. I work with [Dr. Angela Duckworth](angeladuckworth.com), [Dr. Lyle Ungar](https://www.cis.upenn.edu/~ungar/) and [Dr. Stefano Puntoni](https://marketing.wharton.upenn.edu/profile/puntoni/). 
+I am a Postdoctoral Scholar at the [University of Pennsylvania](https://www.upenn.edu)'s Wharton School and a [Penn AI Fellow](https://ai.upenn.edu/penn-ai-fellows). I work with [Dr. Angela Duckworth](https://angeladuckworth.com), [Dr. Lyle Ungar](https://www.cis.upenn.edu/~ungar/) and [Dr. Stefano Puntoni](https://marketing.wharton.upenn.edu/profile/puntoni/). 
 
 My research examines how human–AI systems can enhance long-term human capabilities, rather than just mo
 mentary performance. I build state-of-the-art AI systems and then leverage psychological theory to understand
