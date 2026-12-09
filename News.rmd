@@ -18,6 +18,7 @@
 </div>
 
 ::: {.news}
+- **March 2027** I will run a workshop, Claude Code for Consumer Researchers, at the [Society for Consumer Psychology (SCP) conference](https://myscp.org/events/annual27/) in Cancun.[]{.hl}
 - **November 30, 2026** I will join the McCombs School of Business at UT Austin as Assistant Professor of Marketing in June 2027.[]{.hl}
 - **November 18, 2026** I gave a talk at the Penn Social Psychology series. [Slides](https://lirabenjamin.github.io/penn-socialpsych-talk/){.nb .nb-slides}
 - **November 13, 2026** I gave a job talk at the UT Austin McCombs marketing seminar.
