@@ -4,6 +4,13 @@
 .news-filter { margin: 0.4em 0 1.2em; }
 .news-filter .btn.active { background-color: #337ab7; border-color: #2e6da4; color: #fff; box-shadow: none; }
 .news.highlights-only li:not(.highlight) { display: none; }
+.news a.nb { display: inline-block; font-size: 0.72em; font-weight: 600; line-height: 1.5; padding: 0 0.55em; border: 1px solid; border-radius: 999px; vertical-align: 0.1em; white-space: nowrap; text-decoration: none; letter-spacing: 0.02em; }
+.news a.nb:hover, .news a.nb:focus { text-decoration: none; filter: brightness(0.95); }
+.news a.nb-paper  { color: #1f4e85; background: #eaf1f9; border-color: #c3d5ea; }
+.news a.nb-press  { color: #7a4600; background: #fbf2e3; border-color: #ecd6b0; }
+.news a.nb-talk   { color: #276238; background: #eaf5ed; border-color: #bfdcc7; }
+.news a.nb-video  { color: #8f2a3b; background: #faecee; border-color: #ecc5cc; }
+.news a.nb-slides { color: #563b8a; background: #f1edf8; border-color: #d4c8e8; }
 </style>
 
 <div class="news-filter btn-group btn-group-xs" role="group" aria-label="Filter news">
@@ -13,43 +20,42 @@
 
 ::: {.news}
 - **November 30, 2026** I will join the McCombs School of Business at UT Austin as Assistant Professor of Marketing in June 2027.[]{.hl}
-- **November 18, 2026** I gave a talk at the [Penn Social Psychology series](https://lirabenjamin.github.io/penn-socialpsych-talk/).
+- **November 18, 2026** I gave a talk at the Penn Social Psychology series. [Slides](https://lirabenjamin.github.io/penn-socialpsych-talk/){.nb .nb-slides}
 - **November 13, 2026** I gave a job talk at the UT Austin McCombs marketing seminar.
 - **November 10, 2026** I spoke on "Will AI Make Us Smarter or Stupider?" at the OverdriveAI Summit (TechUnited:NJ).[]{.hl}
-- **November 3, 2026** I presented at the [INFORMS Annual Meeting 2026](https://lirabenjamin.github.io/alp-informs-2026/).[]{.hl}
+- **November 3, 2026** I presented at the INFORMS Annual Meeting 2026. [Slides](https://lirabenjamin.github.io/alp-informs-2026/){.nb .nb-slides}[]{.hl}
 - **October 22, 2026** I joined the "Early Indicators" panel at the MIT AI and the Brain Workshop.[]{.hl}
 - **October 8, 2026** I gave a job talk at the BU Questrom marketing seminar.
-- **September 2026** I presented [Generative AI Can Harm Teaching](https://papers.ssrn.com/abstract=7007339) at the Wharton Business and Generative AI Conference.
 - **September 2026** I presented Synthetic Contact at the Association for Consumer Research (ACR) conference in Chicago.[]{.hl}
 - **August 2026** I spoke on designing beneficial AI at the Choice Symposium in Vail.[]{.hl}
-- **July 2026** The [Hechinger Report](https://hechingerreport.org/proof-points-ai-in-teaching/) and [The Quiet Cost](https://quietcostweekly.com/issues/ai-can-help-you-and-still-cost-the-room/) covered our paper on AI in teaching.[]{.hl}
-- **July 2026** I presented Synthetic Contact at the PLAMADISO Talks, Weizenbaum Institute ([recording](https://www.youtube.com/watch?v=RTVdwSW0HTc)).[]{.hl}
+- **July 2026** The Hechinger Report and The Quiet Cost covered our paper on AI in teaching. [Press](https://hechingerreport.org/proof-points-ai-in-teaching/){.nb .nb-press title="The Hechinger Report"} [Press](https://quietcostweekly.com/issues/ai-can-help-you-and-still-cost-the-room/){.nb .nb-press title="The Quiet Cost"}[]{.hl}
+- **July 2026** I presented Synthetic Contact at the PLAMADISO Talks, Weizenbaum Institute. [Video](https://www.youtube.com/watch?v=RTVdwSW0HTc){.nb .nb-video}[]{.hl}
 - **July 2026** I presented Coach not Crutch at the Academy of Management (AOM) Annual Meeting.[]{.hl}
-- **July 2, 2026** Our preprint [Synthetic Contact with AI Reduces Cross-Partisan Animosity](https://arxiv.org/abs/2607.02181) is on arXiv.[]{.hl}
+- **July 2, 2026** Our preprint Synthetic Contact with AI Reduces Cross-Partisan Animosity is on arXiv. [Paper](https://arxiv.org/abs/2607.02181){.nb .nb-paper}[]{.hl}
 - **June 2026** I presented Coach not Crutch at the BDRM Conference in New York.[]{.hl}
-- **June 17, 2026** Our [preprint](https://osf.io/jsz58) with Kibum Moon and colleagues on AI-era college admissions essays is on OSF.
+- **June 17, 2026** Our preprint with Kibum Moon and colleagues on AI-era college admissions essays is on OSF. [Paper](https://osf.io/jsz58){.nb .nb-paper}
 - **January 28, 2026** I was named a [Penn AI Fellow](https://ai.upenn.edu/penn-ai-fellows).[]{.hl}
-- **January 28, 2026** Our article for HBR is now live: [How Gen Z Uses Gen AI—and Why It Worries Them](https://hbr.org/2026/01/how-gen-z-uses-gen-ai-and-why-it-worries-them).[]{.hl}
+- **January 28, 2026** Our article for HBR is now live: How Gen Z Uses Gen AI—and Why It Worries Them. [Paper](https://hbr.org/2026/01/how-gen-z-uses-gen-ai-and-why-it-worries-them){.nb .nb-paper}[]{.hl}
 - **December 2025** My PhD from the University of Pennsylvania was conferred.[]{.hl}
 - **2025** I received the SASGov Research Grant.
-- **November 2025** I presented Coach not Crutch at the [Psychology of Technology Conference](https://www.psychoftech.org/conferences) in Washington, DC.
+- **November 2025** I presented Coach not Crutch at the Psychology of Technology Conference in Washington, DC. [Talk](https://www.psychoftech.org/conferences){.nb .nb-talk}
 - **October 2, 2025** Starting my Wharton postdoc with Stefano Puntoni (Marketing), Angela Duckworth (Psychology, OID), and Lyle Ungar (CS)\![]{.hl}
-- **September 25, 2025** I posted an updated preprint for my job market paper on [ArXiv](https://arxiv.org/pdf/2502.02880).
+- **September 25, 2025** I posted an updated preprint for my job market paper on ArXiv. [Paper](https://arxiv.org/pdf/2502.02880){.nb .nb-paper}
 - **August 29, 2025** Successfully defended my dissertation. See recording [here], [slides], and [PDF].
-- **May 31, 2025** [CNBC](https://www.cnbc.com/2025/05/31/angela-duckworth-how-kids-can-use-ai-to-become-smarter-adults.html) featured our Coach not Crutch research.[]{.hl}
-- **May 2025** I presented Coach not Crutch at Wharton's [AI and the Future of Work Conference](https://ai.wharton.upenn.edu/events/ai-and-the-future-of-work-agenda/).
+- **May 31, 2025** CNBC featured our Coach not Crutch research. [Press](https://www.cnbc.com/2025/05/31/angela-duckworth-how-kids-can-use-ai-to-become-smarter-adults.html){.nb .nb-press}[]{.hl}
+- **May 2025** I presented Coach not Crutch at Wharton's AI and the Future of Work Conference. [Talk](https://ai.wharton.upenn.edu/events/ai-and-the-future-of-work-agenda/){.nb .nb-talk}
 - **May 19, 2025** Microsoft Research intern in Computational Social Science: AI and human forecasting with [Dan Goldstein](https://www.dangoldstein.com) and [Jaeyoon Song](https://jaeyoon.io)\![]{.hl}
 - **May 5, 2025** I won the Psychology of Technology Dissertation Award\![]{.hl}
 - **November 2024** I presented "Can generative AI make you smart?" at the NeurIPS Behavioral Machine Learning workshop.
 - **August 2024** I presented our reference bias work at the European Conference on Personality in Berlin.
-- **June 2024** I led an [AI fundamentals session](https://docs.google.com/presentation/d/1ywBzONonQ1c-59DTzPZv7m5272WVls362gmeonQ5MIY/edit#slide=id.g1f3cb571b55_0_5) and joined a panel with Angela Duckworth at Common App Illuminate.
-- **May 2024** [The Global Temperament Project](https://doi.org/10.1037/dev0001732) was published in Developmental Psychology.
+- **June 2024** I led an AI fundamentals session and joined a panel with Angela Duckworth at Common App Illuminate. [Slides](https://docs.google.com/presentation/d/1ywBzONonQ1c-59DTzPZv7m5272WVls362gmeonQ5MIY/edit#slide=id.g1f3cb571b55_0_5){.nb .nb-slides}
+- **May 2024** The Global Temperament Project was published in Developmental Psychology. [Paper](https://doi.org/10.1037/dev0001732){.nb .nb-paper}
 - **May 2024** I presented at the Talking to Machines Workshop (IMEBESS) in Riga.
 - **Feb 8, 2024** I'm at SPSP, presenting our admissions paper and "Compared to Whom?" at the Personality Preconference!
-- **November 21, 2023** [Forbes](https://www.forbes.com/sites/brennanbarnard/2023/11/21/will-ai-be-reviewing-your-college-application/) covered our Science Advances paper on AI in admissions.[]{.hl}
-- **November 3, 2023** Lyle Ungar is presenting a talk on [Using Large Language Models to Help People be their ‘Best’ Selves](https://docs.google.com/presentation/d/1uBJ-QEi5HdSsGPWpj4m39iUbypWwS1dt/edit#slide=id.p1) at the [Psychology of Technology Conference](https://www.psychoftech.org/2023-conference#:~:text=The%20USC%20Marshall's%20Neely%20Center,sponsored%20by%20the%20University%20of)!
-- **October 12, 2023** Our paper on Using AI to Measure Personal Qualities in Admissions was published in [Science Advances](https://www.science.org/doi/10.1126/sciadv.adg9405) today.[]{.hl}
-- **March 14, 2023** [Counselor Bites](https://www.collegeguidancenetwork.com): AI's future in admissions with Brennan Barnard and CommonApp CEO Jenny Rickard ([video](https://www.library.collegeguidancenetwork.com/library/resources/video/ccb7e7c4-b0bf-4981-b6cb-2ec2cfb371df), [resources](https://www.library.collegeguidancenetwork.com/library/resources/pdf/e7068264-df60-4d9b-a302-2e418cbe32b9)).
+- **November 21, 2023** Forbes covered our Science Advances paper on AI in admissions. [Press](https://www.forbes.com/sites/brennanbarnard/2023/11/21/will-ai-be-reviewing-your-college-application/){.nb .nb-press}[]{.hl}
+- **November 3, 2023** Lyle Ungar is presenting a talk on Using Large Language Models to Help People be their ‘Best’ Selves at the Psychology of Technology Conference! [Slides](https://docs.google.com/presentation/d/1uBJ-QEi5HdSsGPWpj4m39iUbypWwS1dt/edit#slide=id.p1){.nb .nb-slides} [Talk](https://www.psychoftech.org/2023-conference#:~:text=The%20USC%20Marshall's%20Neely%20Center,sponsored%20by%20the%20University%20of){.nb .nb-talk}
+- **October 12, 2023** Our paper on Using AI to Measure Personal Qualities in Admissions was published in Science Advances today. [Paper](https://www.science.org/doi/10.1126/sciadv.adg9405){.nb .nb-paper}[]{.hl}
+- **March 14, 2023** [Counselor Bites](https://www.collegeguidancenetwork.com): AI's future in admissions with Brennan Barnard and CommonApp CEO Jenny Rickard ([resources](https://www.library.collegeguidancenetwork.com/library/resources/pdf/e7068264-df60-4d9b-a302-2e418cbe32b9)). [Video](https://www.library.collegeguidancenetwork.com/library/resources/video/ccb7e7c4-b0bf-4981-b6cb-2ec2cfb371df){.nb .nb-video}
 - **February 2023** I joined a panel on industry and academia collaboration at the SPSP Language Preconference in Atlanta.
 - **Summer, 2022** I am participating in the [Summer Institute in Computational Social Science](https://sicss.io).
 :::
